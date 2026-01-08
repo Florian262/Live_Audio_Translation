@@ -1,4 +1,4 @@
-LIVE MOVIE TRANSLATOR (EN → AL)
+LIVE MOVIE TRANSLATOR
 
 1. Install Python 3.10+
 2. Install dependencies:
